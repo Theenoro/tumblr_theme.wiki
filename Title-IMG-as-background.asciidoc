@@ -17,6 +17,6 @@ and
      z-index: -1;
      top: 0;
      width: 100%;
-     background-image: url('background-image:url('{HeaderImage}');');
+     background-image: url('background-image:url('{HeaderImage}');
      background-size: cover;
 }
