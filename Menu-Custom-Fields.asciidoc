@@ -1,0 +1,12 @@
+So if you want to add some custom fields under the menu, just search in the document for 
+----
+<!-- Under Menu Thing -->
+----
+
+and add this.
+[source,html]
+----
+<div class="card">
+YOUR TEXT
+</div>
+----
