@@ -1,14 +1,16 @@
-Set 
-
+Replace this 
+[source,css]
+----
 .container {
     width: 1070px;
     margin-left: auto;
     margin-right: auto;
     margin-top: 50px;
 }
-
-and
-
+----
+and replace the class .app-header
+[source,css]
+----
 .app-header {
      background-color: #1ABDB6;
      min-height: 100vh;
@@ -20,3 +22,4 @@ and
      background-image: url('background-image:url('{HeaderImage}');
      background-size: cover;
 }
+----
